@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "Satya",
+        "age": 22,
+        "course": "Gen Ai"
+    },
+    {
+        "id": 2,
+        "name": "Ankit",
+        "age": 21,
+        "course": "Bfarma"
+    },
+    {
+        "id": 3,
+        "name": "Ritesh",
+        "age": 23,
+        "course": "MongoDB"
+    },
+    {
+        "id": 4,
+        "name": "Kriti",
+        "age": 24,
+        "course": "Bca"
+    },
+    {
+        "id": 5,
+        "name": "Akul",
+        "age": 29,
+        "course": "Cloud"
+    },
+    {
+        "id": 7,
+        "name": "Happy",
+        "age": 22,
+        "course": "Ai/Ml"
+    },
+    {
+        "id": 8,
+        "name": "Rakesh",
+        "age": 23,
+        "course": "Space_science"
+    }
+]
